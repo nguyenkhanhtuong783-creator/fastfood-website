@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Thanh Toán</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial;
+    }
+
+    body{
+      background:#f5f5f5;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+    }
+
+    .container{
+      width:90%;
+      max-width:500px;
+      background:#fff;
+      padding:40px;
+      border-radius:20px;
+      box-shadow:0 5px 20px rgba(0,0,0,.1);
+    }
+
+    h1{
+      text-align:center;
+      margin-bottom:30px;
+      font-size:36px;
+    }
+
+    input,
+    textarea{
+      width:100%;
+      padding:15px;
+      margin-bottom:20px;
+      border:1px solid #ddd;
+      border-radius:10px;
+      font-size:16px;
+    }
+
+    textarea{
+      height:120px;
+      resize:none;
+    }
+
+    .btn{
+      width:100%;
+      padding:16px;
+      border:none;
+      background:#111;
+      color:#fff;
+      border-radius:10px;
+      font-size:17px;
+      cursor:pointer;
+      transition:.3s;
+    }
+
+    .btn:hover{
+      background:#ff5722;
+    }
+
+    .back{
+      display:inline-block;
+      margin-top:20px;
+      color:#111;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Thanh Toán</h1>
+
+    <form onsubmit="datHang(event)">
+
+      <input type="text" placeholder="Họ và tên" required>
+
+      <input type="text" placeholder="Số điện thoại" required>
+
+      <input type="text" placeholder="Địa chỉ giao hàng" required>
+
+      <textarea placeholder="Ghi chú đơn hàng"></textarea>
+
+      <button class="btn">
+        Xác Nhận Đặt Hàng
+      </button>
+
+    </form>
+
+    <a href="index.html" class="back">
+      ← Quay lại trang chủ
+    </a>
+
+  </div>
+
+  <script>
+
+    function datHang(event){
+
+      event.preventDefault();
+
+      alert("Đặt hàng thành công!");
+
+    }
+
+  </script>
+
+</body>
+</html>
